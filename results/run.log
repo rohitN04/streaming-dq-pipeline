@@ -1,0 +1,50 @@
+{
+  "logical_events": 597943,
+  "wire_messages": 615798,
+  "planted": {
+    "duplicates": 17855,
+    "late": 5877,
+    "poison": 291,
+    "invalid": 1824
+  },
+  "generate_seconds": 16.9,
+  "run_a": {
+    "seconds": 23.4,
+    "messages_per_second": 26328,
+    "crashes_injected": 3,
+    "silver_rows": 595828,
+    "missing_vs_truth": 0,
+    "extra_vs_truth": 0,
+    "duplicate_messages_dropped": 17796,
+    "quarantined_unique": 1824,
+    "quarantine_recall": 1.0,
+    "quarantine_precision": 1.0,
+    "quarantine_reasons": {
+      "unknown_type": 480,
+      "non_positive_qty": 470,
+      "negative_amount": 456,
+      "missing_customer_id": 418
+    },
+    "dead_letter_messages": 297,
+    "late_flag_recall": 0.5997608472839084,
+    "late_flag_precision": 1.0,
+    "gold_refreshes": 7,
+    "day_partitions_recomputed": 74,
+    "gold_days_matching_truth": 30,
+    "gold_days": 30,
+    "gold_checksum": "0b6ada0a869b4b24"
+  },
+  "replay_checksum_equal": true,
+  "replay_seconds": 14.0,
+  "naive": {
+    "late_events_dropped": 5247,
+    "orders_error_pct": 2.27,
+    "gmv_error_pct": -32.13,
+    "worst_day_gmv_error_pct": 100.0,
+    "days_matching_truth": 0
+  },
+  "truth_totals": {
+    "orders": 59797,
+    "gmv_dollars": 2857660.5
+  }
+}

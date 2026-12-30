@@ -1,0 +1,5 @@
+results/*.duckdb*
+results/log/
+results/*.pt
+__pycache__/
+.pytest_cache/
